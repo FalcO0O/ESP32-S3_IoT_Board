@@ -11525,7 +11525,7 @@
 			(at 1.25 -3.55 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "114078d1-4cb5-4ef3-a7a9-48abf49525ee")
+			(uuid "4478e440-5d10-47d1-b0a7-85c6c94737a2")
 			(effects
 				(font
 					(size 1 1)
@@ -11537,7 +11537,7 @@
 			(at 1.25 4.6 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bd9a99a5-499d-4e7b-8b0f-a6ddbffe65d1")
+			(uuid "e1047603-1daa-4333-b8a9-3e4c32e080c6")
 			(effects
 				(font
 					(size 1 1)
@@ -11549,7 +11549,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "31570051-1e58-43c1-ac64-2c44b8ac3929")
+			(uuid "ec13b4da-1ec8-4941-8481-27daa7aa068b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11561,7 +11561,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dacb0f8d-cb6a-45c9-95b3-1a109b6e9c8a")
+			(uuid "7d908fc5-74a1-42b7-8da0-3d74c255a73a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23142,7 +23142,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
-			(at -2.7125 0.006 0)
+			(at -2.743311 0.125 0)
 			(layer "B.SilkS")
 			(uuid "02ecdbd3-4e3c-44b8-957f-b16736498640")
 			(effects
@@ -29079,7 +29079,7 @@
 		)
 	)
 	(gr_text "V_USB"
-		(at 34.275 55.4 0)
+		(at 34.3 55.275 0)
 		(layer "F.SilkS")
 		(uuid "1058c205-0270-4fb4-94cd-4d2a20fc90bc")
 		(effects
@@ -29544,7 +29544,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 37.175 59.425 0)
+		(at 34.575 61.725 0)
 		(layer "F.SilkS")
 		(uuid "fe18702a-9252-4602-bc86-9e86ca3e2c2c")
 		(effects
