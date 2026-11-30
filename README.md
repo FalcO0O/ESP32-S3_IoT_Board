@@ -1,41 +1,45 @@
 # ESP32-S3 IoT Carrier Board
 
-A simple and versatile IO carrier board (PCB) designed to simplify the integration of IoT sensors and actuators with the ESP32S3.
+Carrier board for the ESP32-S3 featuring JST 2.50mm peripheral ports, an onboard 3.3V/2A regulator, and per-pin signal conditioning.
 
 ![PCB sideview](img/pcb1.png)
 
-## Main Features
+## Features
 
-* **5x JST 2.50mm Ports (4-pin):** Convenient connectors for easy peripheral attachment.
-* **2x JST 2.50mm Ports (6-pin):** Dedicated bus connectors for I2C, SPI, or other multi-wire protocols.
-* **Built-in 3.3V Regulator:** High-efficiency converter supporting up to **2A** of current.
-* **Triple-Mode Pin Configuration:** Each control pin can be hardware-configured in three ways to suit your application:
-    1. **Direct to ESP32:** For standard 3.3V logic and digital communication.
-    2. **Voltage Divider:** Enables safe reading of higher-voltage analog or digital signals.
-    3. **MOSFET Driver (Low-side switch):** For controlling high-current devices like LED strips, relays, or small motors.
+- **5x 4-pin JST 2.50mm ports** for sensors and general I/O.
+- **2x 6-pin JST 2.50mm ports** for I2C, SPI, or other multi-wire buses.
+- **Onboard 3.3V regulator** rated up to **2A**.
+- **Configurable signal pins** — each line is configured by populating specific footprints:
+  1. **Direct to ESP32:** Solder a `0Ω` jumper on the series resistor pad for standard I/O.
+  2. **Voltage Divider:** Populate the two divider resistor pads to step down higher-voltage signals.
+  3. **Low-side MOSFET:** Populate the MOSFET and gate resistors to switch loads like LED strips, relays, or small motors.
 
-## Pinout (JST 2.50mm)
+## Pinout (4-pin JST 2.50mm)
 
-All five 4-pin connectors share the same standardized pinout:
+All five 4-pin ports share the same pinout:
 
-| Pin | Function | Description |
+| Pin | Signal | Notes |
 | :--- | :--- | :--- |
-| **1** | `VCC (+)` | Power supply for the external device. |
-| **2** | `GND (-)` | Common ground. |
-| **3** | `SIG_1` | Control Pin 1 (Direct / Divider / MOSFET). |
-| **4** | `SIG_2` | Control Pin 2 (Direct / Divider / MOSFET). |
+| **1** | `VCC (+)` | Power output for the connected device |
+| **2** | `GND (-)` | Ground |
+| **3** | `SIG_1` | Control pin 1 (Direct / Divider / MOSFET) |
+| **4** | `SIG_2` | Control pin 2 (Direct / Divider / MOSFET) |
 
-## Schematics:
+## Hardware Tips
+
+- **Cutting the board down:** If you don't need all the ports and want a smaller footprint, you can trim off the bottom section of the PCB to remove the lower 2 or 4 ports. Silkscreen dots mark the cut lines so you can easily line up a straight cut.
+- **Power terminal routing:** If the power terminal block orientation gets in the way of your enclosure or wiring, solder the screw terminal upside down (from the bottom side) to route the wires wherever you need.
+
+## Schematics
 
 <p align="center">
   <img src="img/schematic.png" alt="PCB schematic" height="400px">
-  <img src="img/deriv_schematic.png" alt="PCB deriv-schematic" height="400px">
+  <img src="img/flex_io.png" alt="PCB flex_io-schematic" height="400px">
 </p>
 
 ## Repository Contents
 
-This repository includes all necessary files for manufacturing and assembly:
-* **Schematics:** Detailed circuit diagrams.
-* **Gerber Files:** Production-ready files for PCB fabrication.
-* **BOM (Bill of Materials):** A complete list of required components.
-* **3D Model:** The board layout in `.step` format for enclosure design.
+- **Schematics:** Full circuit diagrams.
+- **Gerbers:** Fabrication files for PCB manufacturing.
+- **BOM & Interactive HTML BOM (`ibom.html`):** Standard parts list plus an interactive browser-based placement guide for hand assembly.
+- **3D Model:** `.step` file for enclosure design and fit checks.
